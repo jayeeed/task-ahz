@@ -1,0 +1,7 @@
+.venv/
+.history/
+*.pyc
+celerybeat-schedule.dir
+celerybeat-schedule.bak
+celerybeat-schedule.dat
+library.db
